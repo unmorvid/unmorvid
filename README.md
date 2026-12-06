@@ -3,7 +3,11 @@
 </p>
 
 <p align="left">
-  <img src="./assets/name.svg" height="48" alt="Lucas ドウラード">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/name-light.svg">
+    <img src="./assets/name-light.svg" height="48" alt="Lucas ドウラード">
+  </picture>
 </p>
 
 CEO @ [Gulosinhos](https://github.com/gulosinhos)
